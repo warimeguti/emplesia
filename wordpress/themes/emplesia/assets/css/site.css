@@ -504,3 +504,25 @@ form.wp-block-search { display: block; }
 .partner-logos.partner-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
 .partner-logos.partner-strip .partner-logo a { height: 42px; width: auto; }
 .partner-logos.partner-strip .partner-logo img { height: 42px; max-height: none; width: auto; max-width: none; }
+
+/* Share buttons on stories and blog posts (markup from the Emplesia Core plugin) */
+.share { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.share ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.share li { margin: 0; }
+.share a, .share button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 700; font-size: 15px; line-height: 1; text-decoration: none; cursor: pointer; border-radius: 999px; transition: background .2s, color .2s, border-color .2s; }
+.share svg { width: 18px; height: 18px; flex: none; }
+.share-label { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+/* In the purple post header: round icon buttons */
+.share-top { margin-top: 18px; }
+.share-top .share-label { color: #EDE5F6; }
+.share-top a, .share-top button { width: 40px; height: 40px; justify-content: center; padding: 0; color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35); }
+.share-top a span, .share-top button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.share-top a:hover, .share-top button:hover, .share-top button.is-copied { background: var(--gold); border-color: var(--gold); color: var(--deep); }
+/* At the end of the post: labelled buttons */
+.share-bottom { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); }
+.share-bottom .share-label { color: var(--muted); width: 100%; }
+.share-bottom a, .share-bottom button { padding: 10px 16px 10px 12px; color: #fff; background: var(--purple); border: 1px solid var(--purple); }
+.share-bottom a:hover { background: var(--deep); border-color: var(--deep); }
+.share-bottom button { background: #fff; color: var(--purple); border-color: var(--line); }
+.share-bottom button:hover, .share-bottom button.is-copied { border-color: var(--purple); }
+@media (max-width: 600px) { .share-bottom a, .share-bottom button { font-size: 14px; padding: 9px 14px 9px 10px; } }

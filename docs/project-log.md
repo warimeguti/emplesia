@@ -49,9 +49,9 @@ Live at **https://emplesia.jguti.net** (WordPress 7.1.5, staging). The static dr
 - "Discourage search engines" is ON while staging. Turn OFF at launch.
 - Sample post and comment trashed. Hostinger AI and Hostinger Reach plugins deactivated (Hub and Tools kept on). Hostinger AI theme can be removed later.
 
-**Theme "Emplesia" (v0.1.1) and plugin "Emplesia Core" (v0.2.0)**, both active. Files: Downloads\Emplesia WordPress\emplesia.zip and emplesia-core.zip (match the live site, checked 1 Dec).
+**Theme "Emplesia" (v0.1.1) and plugin "Emplesia Core" (v0.2.0; v0.3.0 from 2 Dec)**, both active. Files: Downloads\Emplesia WordPress\emplesia.zip and emplesia-core.zip (match the live site, checked 1 Dec).
 - Theme: block theme built from the draft's CSS; header (with search) and footer; templates for pages, posts, archives, search results (with search box), 404 and a "Text page" template. Light YouTube embed, story filter, phone menu. Single posts show the post's own photos (no duplicate header image).
-- Plugin: **Component** (Literacy > Media literacy / Environment literacy > Plastic pollution / Climate change literacy; Youth mentoring and development; Organisational support > Karkar Solwara Warriors / Iringa Reforestation Project / The Healthy Oceans Network) and **Location** (Port Moresby, Madang, East Sepik) for posts; for posts from the old blog, a "First published on the Emplesia blog" link and card summaries that skip photo captions and "By NAME". The one-time import tool used on 30 Nov has been removed.
+- Plugin: **Component** (Literacy > Media literacy / Environment literacy > Plastic pollution / Climate change literacy; Youth mentoring and development; Organisational support > Karkar Solwara Warriors / Iringa Reforestation Project / The Healthy Oceans Network) and **Location** (Port Moresby, Madang, East Sepik) for posts; for posts from the old blog, card summaries that skip photo captions and "By NAME" (the "First published on the Emplesia blog" link was removed on 2 Dec). The one-time import tool used on 30 Nov has been removed.
 - Small fixes are made in Appearance > Theme File Editor / Plugin File Editor and mirrored in the zips.
 
 **Content**
@@ -182,6 +182,10 @@ Design canvas: https://claude.ai/artifact/UNgdg1kb3xHuXxG6ZTnWKu. JPGs in Downlo
 - Logo files were captured from each partner's site as PNGs (Downloads\Emplesia Partner Logos); Media Library IDs 142–145. The Greengrants logo is long and thin and looks small; a compact version would help. **Permission to show the logos still to be confirmed by Rosa**, especially the French Embassy (rules on the government emblem).
 - **"Hello world" problem (fixed)**: Rosa saw the default "Hello world" blog page. Hostinger's CDN had cached the home page from the day WordPress was installed (kept up to 7 days), so logged-out visitors got the old copy. Fixed with **Hostinger → Tools → Clear cache**; all six pages checked as a logged-out visitor. **Clear the cache after every website change.**
 - Theme files changed: assets/css/site.css (partner logos, social icons) and parts/footer.html; the copy in GitHub matches the live site (2 Dec).
+- **Share buttons on every story and blog post** (plugin Emplesia Core v0.3.0, styles in the theme): a compact row of round icons under the date in the purple header, and a labelled "Share this story" row at the end of the post. Buttons: **Facebook, LinkedIn, WhatsApp, Copy link**. Plain links, no Facebook or LinkedIn scripts (fast, no tracking). New posts get them automatically.
+- **Link previews** (the card Facebook, LinkedIn and WhatsApp show): each post sends its own title, first lines and featured photo. Posts without a photo, and the home page, use a default picture (the group-by-the-sea photo, 1200×630, Media Library "emplesia-share-default"). The 8 stories from Rosa's captions have WebP photos, which LinkedIn may not show, so each has a JPG copy named "<photo>-share" that is used for the preview. If an SEO plugin (Yoast, Rank Math) is added later, it takes over the previews.
+- **Blogspot link removed**: the "First published on the Emplesia blog" line no longer shows on the 28 imported posts (original dates kept; the old blog itself is still online).
+- Checked on all 36 posts as a logged-out visitor (both share rows, preview photo on every post, no Blogspot line). The site is still a draft: test shares should be "Only me" or deleted; when the site moves, the buttons share the new address automatically.
 
 ## Domain and hosting plan (2 Dec 2026)
 
@@ -261,3 +265,4 @@ These are binary files and were delivered in the chat. Upload them to the projec
 - 2 Dec 2026: social links with icons and partner logos (linked) added to the website; Hostinger cache cleared to fix the "Hello world" page.
 - 2 Dec 2026: DNS form for emplesia.org.pg filled in; decided to open a new Hostinger account for Emplesia, with emplesia.org as an optional quick start.
 - 2 Dec 2026: theme, plugin, docs and media put in GitHub (branch `wordpress-site`).
+- 2 Dec 2026: share buttons (Facebook, LinkedIn, WhatsApp, Copy link) and link previews added to all stories and blog posts; Blogspot "First published" link removed.
