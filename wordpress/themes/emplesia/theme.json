@@ -1,0 +1,175 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": false,
+		"useRootPaddingAwareAlignments": false,
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1200px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"palette": [
+				{
+					"slug": "purple",
+					"color": "#600E96",
+					"name": "Emplesia purple"
+				},
+				{
+					"slug": "deep",
+					"color": "#2E0F4A",
+					"name": "Deep purple"
+				},
+				{
+					"slug": "gold",
+					"color": "#FFBF00",
+					"name": "Logo gold"
+				},
+				{
+					"slug": "light",
+					"color": "#F5F0FA",
+					"name": "Light lilac"
+				},
+				{
+					"slug": "ink",
+					"color": "#1E1428",
+					"name": "Ink"
+				},
+				{
+					"slug": "muted",
+					"color": "#4F4560",
+					"name": "Muted text"
+				},
+				{
+					"slug": "white",
+					"color": "#FFFFFF",
+					"name": "White"
+				}
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fontFamilies": [
+				{
+					"slug": "inter",
+					"name": "Inter",
+					"fontFamily": "'Inter', system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Inter",
+							"fontWeight": "400",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/inter-regular.woff"
+							]
+						},
+						{
+							"fontFamily": "Inter",
+							"fontWeight": "600",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/inter-semibold.woff"
+							]
+						},
+						{
+							"fontFamily": "Inter",
+							"fontWeight": "700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/inter-bold.woff"
+							]
+						}
+					]
+				},
+				{
+					"slug": "montserrat",
+					"name": "Montserrat",
+					"fontFamily": "'Montserrat', system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Montserrat",
+							"fontWeight": "100 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/montserrat-var.woff"
+							]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "small",
+					"size": "15px",
+					"name": "Small"
+				},
+				{
+					"slug": "medium",
+					"size": "17px",
+					"name": "Normal"
+				},
+				{
+					"slug": "large",
+					"size": "19px",
+					"name": "Lead"
+				},
+				{
+					"slug": "x-large",
+					"size": "28px",
+					"name": "Large"
+				}
+			]
+		},
+		"spacing": {
+			"units": [
+				"px",
+				"em",
+				"rem",
+				"%",
+				"vw"
+			]
+		}
+	},
+	"styles": {
+		"spacing": {
+			"blockGap": "0px"
+		},
+		"color": {
+			"background": "#FFFFFF",
+			"text": "#1E1428"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--inter)",
+			"fontSize": "17px",
+			"lineHeight": "1.6"
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Footer",
+			"area": "footer"
+		}
+	],
+	"customTemplates": [
+		{
+			"name": "page-text",
+			"title": "Text page (title and plain text)",
+			"postTypes": [
+				"page"
+			]
+		}
+	]
+}
