@@ -279,3 +279,21 @@ function emplesia_core_link_preview() {
 	}
 }
 add_action( 'wp_head', 'emplesia_core_link_preview', 5 );
+
+/**
+ * Let link-preview readers (Facebook, LinkedIn, WhatsApp, X, Telegram) read
+ * the site even while search engines are kept out, so shared links show
+ * their title and photo.
+ *
+ * @param string $output robots.txt text.
+ * @return string
+ */
+function emplesia_core_robots_txt( $output ) {
+	$bots  = array( 'facebookexternalhit', 'Facebot', 'meta-externalagent', 'LinkedInBot', 'WhatsApp', 'Twitterbot', 'TelegramBot' );
+	$allow = '';
+	foreach ( $bots as $bot ) {
+		$allow .= "User-agent: {$bot}\nAllow: /\n\n";
+	}
+	return $allow . $output;
+}
+add_filter( 'robots_txt', 'emplesia_core_robots_txt', 20 );
